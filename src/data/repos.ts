@@ -1,0 +1,22 @@
+/** Snapshot of public repositories (11 Dec 2026). Shown only if the live GitHub API is unavailable. */
+export const repoSnapshot: [name: string, pushed: string, language: string | null][] = [
+  ["PremPortfolio", "2026-12-11", null],
+  ["Food-Waste-Predictor", "2026-11-20", "Python"],
+  ["PrepNova", "2026-10-18", "JavaScript"],
+  ["Finance-Tracker", "2026-09-19", "Java"],
+  ["oneID-Pension-System", "2026-05-30", "PHP"],
+  ["AI-Personal-Coach", "2026-05-14", "HTML"],
+  ["PL-De-Dupe", "2026-05-04", "JavaScript"],
+  ["portfolio", "2026-05-02", "HTML"],
+  ["DSA-A-Z-Practice", "2026-02-05", null],
+  ["UniPrice", "2025-11-28", null],
+  ["NodeJs4Practice", "2025-11-25", null],
+  ["React1st", "2025-11-23", null],
+  ["FarmEmpower", "2025-04-23", "PHP"],
+  ["Meeting-Notes-Generator", "2025-04-04", "Python"],
+  ["COMPARATIVE-ANALYSIS-OF-DISTRIBUTED-FILE-SYSTEMS", "2025-03-29", null],
+  ["Activity", "2025-02-07", null],
+  ["INT219repo", "2025-01-30", null],
+  ["helth-and-fitness", "2024-03-08", null],
+  ["Crafts-Market", "2023-12-07", "HTML"],
+];
